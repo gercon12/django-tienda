@@ -1,0 +1,29 @@
+#Django installation
+
+python -m venv venv
+
+source venv/Scripts/activate
+
+pip install django
+
+#
+django-admin startproject core .
+
+python manage.py startapp tienda
+
+python manage.py runserver
+
+python manage.py migrate
+
+python manage.py createsuperuser
+username: admin
+email address: gcontrerasx@gmail.com
+pc password: admin1234
+laptop passowrod:Paganana
+
+Administracion Django
+usuario: gcontreras
+contraseña: W0lv3r1ne0rigins
+Nombre: German
+Apellidos: Contreras
+Direccion de correo electronico: ingenieria@vosmedia.com
