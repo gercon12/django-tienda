@@ -27,3 +27,13 @@ contraseña: W0lv3r1ne0rigins
 Nombre: German
 Apellidos: Contreras
 Direccion de correo electronico: ingenieria@vosmedia.com
+
+DIA 2, 17/12/2026
+pip install -U django-jazzmin
+
+python manage.py startapp categorias
+
+python manage.py makemigrations categorias
+
+python manage.py migrate
+
